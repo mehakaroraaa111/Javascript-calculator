@@ -31,7 +31,7 @@ Through this project, I practiced:
 
 
 
-## Live Demo
+
 
 https://stalwart-croissant-31b135.netlify.app/
 
